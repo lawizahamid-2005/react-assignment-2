@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #ccfbf1, #f0fdfa);
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 550px;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #ccfbf1;
+  box-shadow: 0 8px 25px rgba(15, 118, 110, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #115e59;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 20px;
+  color: #1e293b;
+}
+
+/* ---------- Step indicator ---------- */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.step.active .circle {
+  background: #0d9488;
+  color: #ffffff;
+}
+
+.step.active {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.step.done .circle {
+  background: #10b981;
+  color: #ffffff;
+}
+
+/* ---------- Fields ---------- */
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+}
+
+.input-error {
+  border-color: #ef4444 !important;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 13px;
+  margin: 5px 0 0;
+}
+
+/* ---------- Buttons ---------- */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #0d9488;
+  color: #ffffff;
+  margin-left: auto;
+}
+
+.btn.primary:hover {
+  background: #0f766e;
+}
+
+.btn.secondary {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.btn.secondary:hover {
+  background: #cbd5e1;
+}
+
+/* ---------- Review ---------- */
+.hint {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.review-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.review-table th,
+.review-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+  word-break: break-word;
+}
+
+.review-table th {
+  color: #475569;
+  width: 40%;
+}
+
+.success {
+  text-align: center;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+  }
+
+  .step-name {
+    font-size: 11px;
+  }
+
+  .btn {
+    padding: 10px 16px;
+  }
+}

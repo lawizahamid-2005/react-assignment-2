@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-assignment-2/static/css/main.549e3597.css",
+    "main.js": "/react-assignment-2/static/js/main.974e818b.js",
+    "static/js/453.40ac05ac.chunk.js": "/react-assignment-2/static/js/453.40ac05ac.chunk.js",
+    "index.html": "/react-assignment-2/index.html",
+    "main.549e3597.css.map": "/react-assignment-2/static/css/main.549e3597.css.map",
+    "main.974e818b.js.map": "/react-assignment-2/static/js/main.974e818b.js.map",
+    "453.40ac05ac.chunk.js.map": "/react-assignment-2/static/js/453.40ac05ac.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.549e3597.css",
+    "static/js/main.974e818b.js"
+  ]
+}
